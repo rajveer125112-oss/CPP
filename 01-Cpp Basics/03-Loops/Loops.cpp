@@ -180,11 +180,11 @@ cout<<count;
 
         // pairs
 
-        int n6;
-        cout<<"Enter the value whose pairs you want to calculate ="; cin>>n6;
-        for(int i=2;i<=n6;i++){
-            for(int j=2;j<=n6;j++){
-                if(i*j==n6){
+        int n10;
+        cout<<"Enter the value whose pairs you want to calculate ="; cin>>n10;
+        for(int i=2;i<=n10;i++){
+            for(int j=2;j<=n10;j++){
+                if(i*j==n10){
                     cout<<i<<" "<<j;
                     return 0;
                 }
