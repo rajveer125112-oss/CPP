@@ -23,12 +23,6 @@
 
 ---
 
-## ⚡ STL Toolkit
-
-`vector` `pair` `string` `map` `set` `unordered_map` `unordered_set` `stack` `queue` `priority_queue` `sort` `binary_search` `lower_bound` `upper_bound`
-
----
-
 ## 📈 Progress
 
 - [x] Cpp Basics
