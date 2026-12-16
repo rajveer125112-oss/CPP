@@ -17,9 +17,9 @@
 | # | Topic | What's Inside |
 |:-:|-------|---------------|
 | 01 | 🧱 [**Cpp Basics**](./01-Cpp%20Basics) | I/O, data types, loops, conditions, functions |
-| 02 | 🔤 [**Arrays and Strings**](./02-Arrays%20and%20Strings) | Arrays, strings |
+| 02 | 🔤 [**Arrays and Strings**](./02-Arrays%20and%20Strings) | Arrays, strings, Hashing |
 | 03 | 🔗 [**References**](./03-References) | Passing vectors by reference |
-| 04 | 📦 [**STL**](./04-STL) | Containers, sorting, binary search |
+| 04 | 📦 [**STL**](./04-STL) | Containers, Iterators |
 
 ---
 
